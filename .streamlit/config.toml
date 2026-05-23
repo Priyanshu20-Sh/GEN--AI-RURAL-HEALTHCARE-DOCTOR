@@ -1,0 +1,4 @@
+[server]
+# Blacklist the virtual environment and metadata folders from Streamlit's file watcher.
+# This prevents Streamlit from recursively scanning packages in 'venv' and printing torchvision warnings.
+folderWatchBlacklist = ["venv", ".git", "__pycache__"]
